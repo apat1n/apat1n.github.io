@@ -1,9 +1,8 @@
-# project
 _site
+.jekyll-cache
+.jekyll-metadata
 .sass-cache
-.vagrant
-
-# general
+.bundle
+vendor
 .DS_Store
-Thumbs.db
-ehthumbs.db
+.idea
